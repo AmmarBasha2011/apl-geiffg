@@ -1,20 +1,20 @@
 {
-  "name": "geiffg",
-  "package": "geiffg",
-  "version": "1.0.0",
-  "title": "مكتبة geiffg — مكتبة setuptools_ext للغة APL للغة APL",
-  "description": "مكتبة setuptools_ext للغة APL. كلمات عربية للغة APL تلف حزمة setuptools_ext.",
-  "entry": "geiffg_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "geiffg"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "geiffg"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-geiffg"
+ "name": "geiffg",
+ "package": "geiffg",
+ "version": "1.0.0",
+ "title": "مكتبة geiffg للغة APL",
+ "description": "مكتبة setuptools_ext للغة APL. كلمات عربية للغة APL تلف حزمة setuptools_ext.",
+ "entry": "geiffg_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "geiffg"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "geiffg"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-geiffg"
 }
